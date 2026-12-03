@@ -1,0 +1,13 @@
+# Local builds, virtual environments and Python caches.
+/build/
+/analysis/
+/.venv/
+**/__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+*.exe
+*.obj
+*.res
+*.spec
+*.tmp

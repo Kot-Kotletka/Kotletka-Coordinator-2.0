@@ -1,0 +1,35 @@
+#include "kotletka_coordinator_version.h"
+#include <winver.h>
+
+1 ICON "assets\\kotletka_cat_laptop.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION KOTLETKA_COORDINATOR_VERSION_COMMA
+ PRODUCTVERSION KOTLETKA_COORDINATOR_VERSION_COMMA
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+#ifdef _DEBUG
+ FILEFLAGS VS_FF_DEBUG
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Kotletka Dongle Coordinator\0"
+            VALUE "FileVersion", KOTLETKA_COORDINATOR_VERSION_STRING "\0"
+            VALUE "InternalName", "KotletkaCoordinator2\0"
+            VALUE "OriginalFilename", "KotletkaCoordinator2.exe\0"
+            VALUE "ProductName", "Kotletka Dongle 2.0\0"
+            VALUE "ProductVersion", KOTLETKA_COORDINATOR_VERSION_STRING "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

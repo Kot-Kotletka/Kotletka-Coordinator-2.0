@@ -1,0 +1,8 @@
+{
+  "abi": "0x00010310",
+  "managed_personalities": ["CAT"],
+  "stock_pairing_supported": true,
+  "cat_products": ["Valve VR Radio", "Kotletka Dongle 2.0"],
+  "source_cat_contract_version": "1.4.0",
+  "source_cat_contract_sha256": "94e89ece7b44f135107d5ae94dea8f29cbb5bfd8dff9957cc1927a805cdbf1e8"
+}
